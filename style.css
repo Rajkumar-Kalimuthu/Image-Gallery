@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.one{
+    color: white;
+    text-align: center;
+}
+body{
+    background-color:blueviolet;
+    font-family: 'Poppins', sans-serif;
+}
+.contain{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    
+
+}
+.contain div{
+       width: 200px;
+       color: white;
+       margin: 10px;
+       flex-basis: 20%;
+       border: 2px solid black;
+         padding: 10px;
+            box-shadow: 5px 5px 10px black;
+}
+.contain div:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+    box-shadow: 5px 5px 15px rgb(255, 230, 0);
+}
